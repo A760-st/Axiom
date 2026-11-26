@@ -1,0 +1,23 @@
+{
+  "name": "axiom-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Axiom 2.0 Monorepo Foundation",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "dev:backend": "npm run dev --workspace=@axiom/backend",
+    "dev:frontend": "npm run dev --workspace=@axiom/frontend"
+  },
+  "devDependencies": {
+    "prettier": "^3.5.1"
+  }
+}

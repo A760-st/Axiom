@@ -1,0 +1,13 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+// NOTE: Axiom 2.0 Phase 0 baseline foundation.
+// No business domain models or tables are defined in Phase 0.
+// Model definitions for the 14 logical modules will be introduced in subsequent phases
+// adhering to explicit module ownership boundaries and DP/C policy decisions.
